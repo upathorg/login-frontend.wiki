@@ -15,7 +15,7 @@
 
 6. File structure
 * `Pages` folder is full view page. It is not components.
-* `Components` is the Components that you make and we can make subFolders for Controlled and UnControlled components.
-* [Controlled vs Uncontrolled components](https://reactjs.org/blog/2018/06/07/you-probably-dont-need-derived-state.html)
+* `Components` is the Components that you make and we can make subFolders for Controlled and Uncontrolled components.
+  [Controlled vs Uncontrolled components](https://reactjs.org/blog/2018/06/07/you-probably-dont-need-derived-state.html)
 * We charge the login page and it's own reducer, action and services in the `Login` folder under `Redux` folder.
 * File structure could be changed by any further dicisions.
